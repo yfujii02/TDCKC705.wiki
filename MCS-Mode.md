@@ -17,7 +17,7 @@ Register values
 
 | Address (hex) | Description | n-bytes/n-bit |
 |---|---|---|
-| 00 | Run mode (footer1) | 3-bit |
+| 00 | Run mode [*](#run-mode) | 3-bit |
 | 01 | Run start   | 1-bit |
 | 02 | Soft reset   | 1-bit |
 | 03 | Board ID (RO) | 4-bit |
@@ -28,9 +28,22 @@ Register values
 | 18~ | Channel mask for PMT | 15-bit |
 | 1A | Enable FMC debug output | 1-bit |
 | 1B | Delay for the test signal | 1-byte |
-| 1D | Spill division (footer2) | 4-bit |
+| 1D | Spill division [**](#spill-divide) | 4-bit |
 
 ___
-footer1
+### Run mode
+| Mode | Description |
+|---|---|
+|3'h0 | Normal |
+|3'h1 | N/A |
+|3'h2 | N/A |
+|3'h3 | N/A |
+|3'h4 | N/A |
+|3'h5 | N/A |
+|3'h6 | N/A |
+|3'h7 | N/A |
 ___
-footer2
+### Spill divide
+| Value | #of MR sync to separate the histogram |
+|---|---|
+| 4'h0 | Every XXX |

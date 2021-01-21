@@ -4,13 +4,16 @@
 Data format
 ===
 
-| header 8bytes | Magic word 32-bit(xAAAAAAAA) + x000 + BufferLabel[3:0] + Spill count[15:0] |
+| Data type | Description |
 |-----|-----|
-| CountCh0[15:0],CountCh1[15:0],...,CountCh72[15:0],CountCh73[15:0]| <-- for Relative time 0 |
-| CountCh0[15:0],CountCh1[15:0],...,CountCh72[15:0],CountCh73[15:0]| <-- for Relative time 1 |
+| header 8bytes | Magic word 32-bit(xAAAAAAAA) + x000 + BufferLabel[3:0] + Spill count[15:0] |
+| CountCh0[15:0],CountCh1[15:0],...,CountCh72[15:0],CountCh73[15:0]| Number of hits / channel at relative time = 0 |
+| CountCh0[15:0],CountCh1[15:0],...,CountCh72[15:0],CountCh73[15:0]| Number of hits / channel at relative time = 1 |
 | ... | ... |
-| CountCh0[15:0],CountCh1[15:0],...,CountCh72[15:0],CountCh73[15:0]| <-- for Relative time 1088 |
+| CountCh0[15:0],CountCh1[15:0],...,CountCh72[15:0],CountCh73[15:0]| Number of hits / channel at relative time = T_Max |
 | footer 8bytes | Magic word 16-bit(xFFFF) + EventMatch[15:0] + #RecordedMRSync[31:0] |
+
+**T_Max=1088**
 
 Register values
 ===
@@ -34,16 +37,22 @@ ___
 ### Run mode
 | Mode | Description |
 |---|---|
-|3'h0 | Normal |
+|3'h0 | Normal operation  |
 |3'h1 | N/A |
 |3'h2 | N/A |
 |3'h3 | N/A |
-|3'h4 | N/A |
-|3'h5 | N/A |
-|3'h6 | N/A |
-|3'h7 | N/A |
+|3'h4 | Test pulse enabled |
+|3'h5 | Test pulse enabled |
+|3'h6 | Test pulse enabled |
+|3'h7 | Test pulse enabled |
 ___
 ### Spill divide
 | Value | #of MR sync to separate the histogram |
 |---|---|
-| 4'h0 | Every XXX |
+| 4'h0 | NMRSYNC[11]==1 && NMRSYNC[10:0]==0, ~10.5ms for 5.2us cycle |
+| 4'h1 | NMRSYNC[12]==1 && NMYSYNC[11:0]==0, ~21ms |
+| 4'h2 | NMRSYNC[13]==1 && NMYSYNC[12:0]==0, ~43ms |
+| 4'h3 | NMRSYNC[14]==1 && NMYSYNC[13:0]==0, ~43ms |
+| ...  | ... |
+| 4'h9 | NMRSYNC[20]==1 && NMYSYNC[19:0]==0, ~5.4sec |
+| Others | Not divide |

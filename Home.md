@@ -7,3 +7,5 @@ Welcome to the TDCKC705 wiki!
 [Wiki written by Fumihito](https://github.com/f-ikeda/KC705_TIPS/wiki)
 
 [For the MCS mode](https://github.com/yfujii02/TDCKC705/wiki/MCS-Mode)
+
+[For the TDC mode](https://github.com/yfujii02/TDCKC705/wiki/TDC-Mode)

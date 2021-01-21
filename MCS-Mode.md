@@ -52,7 +52,7 @@ ___
 | 4'h0 | NMRSYNC[11]==1 && NMRSYNC[10:0]==0, ~10.5ms for 5.2us cycle |
 | 4'h1 | NMRSYNC[12]==1 && NMYSYNC[11:0]==0, ~21ms |
 | 4'h2 | NMRSYNC[13]==1 && NMYSYNC[12:0]==0, ~43ms |
-| 4'h3 | NMRSYNC[14]==1 && NMYSYNC[13:0]==0, ~43ms |
+| 4'h3 | NMRSYNC[14]==1 && NMYSYNC[13:0]==0, ~85ms |
 | ...  | ... |
 | 4'h9 | NMRSYNC[20]==1 && NMYSYNC[19:0]==0, ~5.4sec |
 | Others | Not divide |

@@ -17,9 +17,9 @@ Register values
 
 | Address (hex) | Description | n-bytes/n-bit |
 |---|---|---|
-| 00 | Run mode () | 3-bit |
+| 00 | Run mode (footer1) | 3-bit |
 | 01 | Run start   | 1-bit |
-| 02 | Run reset   | 1-bit |
+| 02 | Soft reset   | 1-bit |
 | 03 | Board ID (RO) | 4-bit |
 | 04~ | Spill number (RO) | 4-byte |
 | 08~ | Header (not in use) | 4-byte |
@@ -28,5 +28,9 @@ Register values
 | 18~ | Channel mask for PMT | 15-bit |
 | 1A | Enable FMC debug output | 1-bit |
 | 1B | Delay for the test signal | 1-byte |
-| 1D | Spill division () | 4-bit |
+| 1D | Spill division (footer2) | 4-bit |
 
+___
+footer1
+___
+footer2

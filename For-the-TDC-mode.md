@@ -1,0 +1,46 @@
+**NOTE** For the MCS mode, you have to use the specific branch [master](https://github.com/yfujii02/TDCKC705) or [yuna](https://github.com/yfujii02/TDCKC705/tree/yuna) for this moment (21/Jan/2021).
+
+
+Data format
+===
+| Data type | Contents |
+|-----|-----|
+| header 13bytes | Magic word 32-bit(0x01234567) + Spill count[15:0] + 0x0 + Board ID[3:0] + Reserved(0x0123456789ABC)|
+| ... | ... |
+| Hit(i)   | Main hodoscope (MPPC)[63:0], PMT[11:0], MR Sync, TDC[26:0]|
+| Hit(i+1) | Main hodoscope (MPPC)[63:0], PMT[11:0], MR Sync, TDC[26:0]|
+| ... | ... |
+| footer 13bytes | Magic word 16-bit(0xAAAAAAAA) + Spill count[15:0] + Event-matching count[15:0] + Write count[31:0] + Reserved(0x012) |
+
+Register values
+===
+
+| Address (hex) | Description | n-bytes/n-bit |
+|---|---|---|
+| 00 | Run mode [*](#run-mode) | 3-bit |
+| 01 | Run start   | 1-bit |
+| 02 | Soft reset   | 1-bit |
+| 03 | Board ID (RO) | 4-bit |
+| 04~07 | Spill number (RO) | 4-byte |
+| 08~0B | Header (def. 0x01234567) | 4-byte |
+| 0C~0F | Footer (def. 0xAAAAAAAA) | 4-byte |
+| 10~17 | Channel mask for MPPC | 8-byte |
+| 18~19 | Channel mask for PMT | 15-bit |
+| 1A | Enable FMC debug output | 1-bit |
+| 1B | Delay for the test signal | 1-byte |
+| 1D | Spill division [**](#spill-divide) | 4-bit |
+| 1E | Reset for spill count | 1-bit |
+| 1F | Timing of reset for spill count from spill end (def. 1us) | 8-bit |
+___
+### Run mode
+| Mode | Description |
+|---|---|
+|3'h0 | TDC? |
+|3'h1 | MCS? |
+|3'h2 | N/A |
+|3'h3 | N/A |
+|3'h4 | N/A |
+|3'h5 | N/A |
+|3'h6 | N/A |
+|3'h7 | Test? |
+___

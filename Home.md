@@ -5,3 +5,5 @@ Welcome to the TDCKC705 wiki!
 [sitcpy](https://github.com/BeeBeansTechnologies/sitcpy)
 
 [Wiki written by Fumihito](https://github.com/f-ikeda/KC705_TIPS/wiki)
+
+[For the MCS mode](https://github.com/yfujii02/TDCKC705/wiki/MCS-Mode)

@@ -1,3 +1,6 @@
+**NOTE** For the MCS mode, you have to use the specific branch [yf_laptop](https://github.com/yfujii02/TDCKC705/tree/yf_laptop) for this moment (21/Jan/2021).
+
+
 Data format
 ===
 

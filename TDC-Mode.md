@@ -26,9 +26,9 @@ Register values
 | 0C~0F | Footer (def. 0xAAAAAAAA) | 4-byte |
 | 10~17 | Channel mask for MPPC | 8-byte |
 | 18~19 | Channel mask for PMT | 15-bit |
-| 1A | Enable FMC debug output | 1-bit |
-| 1B | Delay for the test signal | 1-byte |
-| 1D | Spill division | 4-bit |
+| will 1A | Delay for the test signal | 1-byte |
+| will 1B | Spill division | 4-bit |
+| 1D | Enable reset for spill count | 1-bit |
 | 1E | Reset for spill count | 1-bit |
 | 1F | Timing of reset for spill count from spill end (def. 1us) | 1-byte |
 | 20~23 | (Positive) Time width of pseudo PSPILL (def. 0.5ms) | 4-byte |

@@ -28,9 +28,15 @@ Register values
 | 18~19 | Channel mask for PMT | 15-bit |
 | 1A | Enable FMC debug output | 1-bit |
 | 1B | Delay for the test signal | 1-byte |
-| 1D | Spill division [**](#spill-divide) | 4-bit |
+| 1D | Spill division | 4-bit |
 | 1E | Reset for spill count | 1-bit |
-| 1F | Timing of reset for spill count from spill end (def. 1us) | 8-bit |
+| 1F | Timing of reset for spill count from spill end (def. 1us) | 1-byte |
+| 20~23 | (Positive) Time width of pseudo PSPILL (def. 0.5ms) | 4-byte |
+| 24~27 | (Negative) Time width of pseudo PSPILL (def. 0.5ms) | 4-byte |
+| 28~2B | Frequency of pseudo MR sync (def. 1MHz, 1us) | 4-byte |
+| 2C | Enable pseudo PSPILL | 1-bit |
+| 2D | Enable pseudo MR sync | 1-bit |
+| 2E~F | Reserved | 2-byte |
 ___
 ### Run mode
 | Mode | Description |

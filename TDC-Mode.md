@@ -7,10 +7,10 @@ Data format
 |-----|-----|
 | header 13bytes | Magic word 32-bit(0x01234567) + Spill count[15:0] + 0x0 + Board ID[3:0] + Reserved(0x0123456789ABC)|
 | ... | ... |
-| Hit(i)   | Main hodoscope (MPPC)[63:0], PMT[11:0], MR Sync, TDC[26:0]|
-| Hit(i+1) | Main hodoscope (MPPC)[63:0], PMT[11:0], MR Sync, TDC[26:0]|
+| Hit(i)   | Main hodoscope (MPPC)[63:0], New PMT[1:0], Old PMT[5:0], TC[1:0], BH[1:0], MR Sync, TDC[26:0]|
+| Hit(i+1) | Main hodoscope (MPPC)[63:0], New PMT[1:0], Old PMT[5:0], TC[1:0], BH[1:0], MR Sync, TDC[26:0]|
 | ... | ... |
-| footer 13bytes | Magic word 16-bit(0xAAAAAAAA) + Spill count[15:0] + Event-matching count[15:0] + Write count[31:0] + Reserved(0x012) |
+| footer 13bytes | Magic word 32-bit(0xAAAAAAAA) + Spill count[15:0] + Event-matching count[15:0] + Write count[31:0] + Reserved(0xAB) |
 
 Register values
 ===

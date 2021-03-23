@@ -25,7 +25,7 @@ Register values
 | 08~0B | Header (def. 0x01234567) | 4-byte |
 | 0C~0F | Footer (def. 0xAAAAAAAA) | 4-byte |
 | 10~17 | Channel mask for MPPC | 8-byte |
-| 18~19 | Channel mask for PMT | 15-bit |
+| 18~19 | Channel mask for PMT | 2-byte |
 | will 1A | Delay for the test signal | 1-byte |
 | will 1B | Spill division | 4-bit |
 | 1D | Enable reset for spill count | 1-bit |

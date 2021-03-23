@@ -26,17 +26,15 @@ Register values
 | 0C~0F | Footer (def. 0xAAAAAAAA) | 4-byte |
 | 10~17 | Channel mask for MPPC | 8-byte |
 | 18~19 | Channel mask for PMT | 2-byte |
-| will 1A | Delay for the test signal | 1-byte |
-| will 1B | Spill division | 4-bit |
-| 1D | Enable reset for spill count | 1-bit |
-| 1E | Reset for spill count | 1-bit |
-| 1F | Timing of reset for spill count from spill end (def. 1us) | 1-byte |
+| 1A-1C | Reserved | 3-byte |
+| 1D | spill count reset | 1-bit |
+| 1E~1F | Reserved | 2-byte |
 | 20~23 | (Positive) Time width of pseudo PSPILL (def. 0.5ms) | 4-byte |
 | 24~27 | (Negative) Time width of pseudo PSPILL (def. 0.5ms) | 4-byte |
 | 28~2B | Frequency of pseudo MR sync (def. 1MHz, 1us) | 4-byte |
 | 2C | Enable pseudo PSPILL | 1-bit |
 | 2D | Enable pseudo MR sync | 1-bit |
-| 2E~F | Reserved | 2-byte |
+| 2E~2F | Reserved | 2-byte |
 ___
 ### Run mode
 | Mode | Description |

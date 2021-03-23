@@ -1,4 +1,4 @@
-**NOTE** For the TDC mode, you have to use the specific branch [master](https://github.com/yfujii02/TDCKC705) or [yuna](https://github.com/yfujii02/TDCKC705/tree/yuna) for this moment (21/Jan/2021).
+**NOTE** For the TDC mode, you have to use the specific branch [master](https://github.com/yfujii02/TDCKC705) or [yuna](https://github.com/yfujii02/TDCKC705/tree/yuna) for this moment (23/Mar/2021).
 
 
 Data format

@@ -18,8 +18,8 @@ Register values
 | Address (hex) | Description | n-bytes/n-bit |
 |---|---|---|
 | 00 | Run mode [*](#run-mode) | 3-bit |
-| 01 | Run start   | 1-bit |
-| 02 | Soft reset   | 1-bit |
+| 01 | Run start | 1-bit |
+| 02 | Soft reset | 1-bit |
 | 03 | Board ID (RO) | 4-bit |
 | 04~07 | Spill number (RO) | 4-byte |
 | 08~0B | Header (def. 0x01234567) | 4-byte |
@@ -27,14 +27,24 @@ Register values
 | 10~17 | Channel mask for MPPC | 8-byte |
 | 18~19 | Channel mask for PMT | 2-byte |
 | 1A-1C | Reserved | 3-byte |
-| 1D | spill count reset | 1-bit |
+| 1D | Spill count reset | 1-bit |
 | 1E~1F | Reserved | 2-byte |
 | 20~23 | (Positive) Time width of pseudo PSPILL (def. 0.5ms) | 4-byte |
 | 24~27 | (Negative) Time width of pseudo PSPILL (def. 0.5ms) | 4-byte |
 | 28~2B | Frequency of pseudo MR sync (def. 1MHz, 1us) | 4-byte |
 | 2C | Enable pseudo PSPILL | 1-bit |
 | 2D | Enable pseudo MR sync | 1-bit |
-| 2E~2F | Reserved | 2-byte |
+| 2E | Reserved | 1-byte |
+| 2F | Polarity flip, [1:0] = [Event Match, PSPILL] = (def.)[1,1] (0: flip, 1: no flip) | 2-bit |
+| 30 | Delay for PSPILL | 1-byte |
+| 31 | Delay for MR Sync | 1-byte |
+| 32 | Delay for Event Match | 1-byte |
+| 33 | Delay for BH | 1-byte |
+| 34 | Delay for TC | 1-byte |
+| 35 | Delay for MPPC | 1-byte |
+| 36 | Delay for Old PMT | 1-byte |
+| 37 | Delay for New PMT | 1-byte |
+
 ___
 ### Run mode
 | Mode | Description |

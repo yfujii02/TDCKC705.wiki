@@ -37,14 +37,14 @@ Register values
 | 2D | Enable pseudo MR sync | 1-bit |
 | 2E | SMA Input [1:0] = [Event Match, PSPILL] | 2-bit |
 | 2F | Polarity flip, [1:0] = [Event Match, PSPILL] = (def.)[1,1] (0: flip, 1: no flip) | 2-bit |
-| 30 | Delay for PSPILL | 1-byte |
-| 31 | Delay for MR Sync | 1-byte |
-| 32 | Delay for Event Match | 1-byte |
-| 33 | Delay for BH | 1-byte |
-| 34 | Delay for TC | 1-byte |
-| 35 | Delay for MPPC | 1-byte |
-| 36 | Delay for Old PMT | 1-byte |
-| 37 | Delay for New PMT | 1-byte |
+| 30 | Delay for PSPILL (val*5ns) | 1-byte |
+| 31 | Delay for MR Sync (val*5ns) | 1-byte |
+| 32 | Delay for Event Match (val*5ns) | 1-byte |
+| 33 | Delay for BH (val*5ns) | 1-byte |
+| 34 | Delay for TC (val*5ns) | 1-byte |
+| 35 | Delay for MPPC (val*5ns) | 1-byte |
+| 36 | Delay for Old PMT (val*5ns) | 1-byte |
+| 37 | Delay for New PMT (val*5ns) | 1-byte |
 
 ___
 ### Run mode

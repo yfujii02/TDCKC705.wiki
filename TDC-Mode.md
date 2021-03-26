@@ -28,13 +28,14 @@ Register values
 | 18~19 | Channel mask for PMT | 2-byte |
 | 1A-1C | Reserved | 3-byte |
 | 1D | Spill count reset | 1-bit |
-| 1E~1F | Reserved | 2-byte |
+| 1E | (debug) SMA Input (PSPILL) | 1-byte |
+| 1F | (debug) SMA Input (Event Match) | 1-byte |
 | 20~23 | (Positive) Time width of pseudo PSPILL (def. 0.5ms) | 4-byte |
 | 24~27 | (Negative) Time width of pseudo PSPILL (def. 0.5ms) | 4-byte |
 | 28~2B | Frequency of pseudo MR sync (def. 1MHz, 1us) | 4-byte |
 | 2C | Enable pseudo PSPILL | 1-bit |
 | 2D | Enable pseudo MR sync | 1-bit |
-| 2E | Reserved | 1-byte |
+| 2E | SMA Input [1:0] = [Event Match, PSPILL] | 2-bit |
 | 2F | Polarity flip, [1:0] = [Event Match, PSPILL] = (def.)[1,1] (0: flip, 1: no flip) | 2-bit |
 | 30 | Delay for PSPILL | 1-byte |
 | 31 | Delay for MR Sync | 1-byte |

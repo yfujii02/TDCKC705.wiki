@@ -40,11 +40,12 @@ Register values
 | 30 | Delay for PSPILL (val*5ns) | 1-byte |
 | 31 | Delay for MR Sync (val*5ns) | 1-byte |
 | 32 | Delay for Event Match (val*5ns) | 1-byte |
-| 33 | Delay for BH (val*5ns) | 1-byte |
-| 34 | Delay for TC (val*5ns) | 1-byte |
-| 35 | Delay for MPPC (val*5ns) | 1-byte |
-| 36 | Delay for Old PMT (val*5ns) | 1-byte |
-| 37 | Delay for New PMT (val*5ns) | 1-byte |
+| 33-34 | Delay for BH 1byte/ch (val*5ns) | 2-byte |
+| 35-36 | Delay for TC 1byte/ch (val*5ns) | 2-byte |
+| 37 | Delay for MPPC (val*5ns) | 1-byte |
+| 38 | Delay for Old PMT (val*5ns) | 1-byte |
+| 39 | Delay for Old PMT ALLOR (val*5ns) | 1-byte |
+| 3A | Delay for New PMT (val*5ns) | 1-byte |
 
 ___
 ### Run mode

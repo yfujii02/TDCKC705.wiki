@@ -32,6 +32,13 @@ Register values
 | 1A | Enable FMC debug output | 1-bit |
 | 1B | Delay for the test signal | 1-byte |
 | 1D | Spill division [**](#spill-divide) | 4-bit |
+| 40-41 | # of 1CLK coincidence (40=[15:8]) | 2-byte |
+| 42-43 | # of 2CLK coincidence | 2-byte |
+| 44-45 | # of 3CLK coincidence | 2-byte |
+| 46-47 | # of 4CLK coincidence | 2-byte |
+| 4D | Enable edge detection for TC (def. 2'b11=2'd3) | 1-byte |
+| 4E | Enable edge detection for BH (def. 2'b11=2'd3) | 1-byte |
+| 4F | Enable edge detection for Old hodoscope AllOR (def. 1'b1) | 1-byte |
 
 ___
 ### Run mode
